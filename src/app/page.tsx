@@ -271,10 +271,9 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 py-10 text-sm text-slate-400 flex flex-col md:flex-row items-center justify-between gap-4">
           <div>
             © {new Date().getFullYear()} Trader Class. All rights reserved.
-            <div className="mt-2 text-xs text-slate-500">
-              상호: (사업자명) · 사업자등록번호: (번호) · 통신판매업: (번호)<br/>
-              대표자: (이름) · 주소: (주소) · 이메일: <a className="underline" href="mailto:you@example.com">you@example.com</a>
-            </div>
+           <div className="mt-2 text-xs text-slate-500">
+             대표자 : 송창민 · 연락처 : 010-5428-8889
+           </div>
           </div>
           <div className="flex gap-4">
             <a href="#" className="hover:opacity-80">이용약관</a>
